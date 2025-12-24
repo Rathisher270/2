@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rathisher V | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+body{
+  background:#f3f6fb;
+  color:#333;
+  line-height:1.6;
+}
+
+/* Header */
+header{
+  background:linear-gradient(135deg,#141e30,#243b55);
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+header h1{font-size:36px;}
+header p{margin-top:10px; font-size:17px;}
+header a{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 24px;
+  background:#fff;
+  color:#141e30;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* Section */
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:45px 20px;
+}
+.section-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+.section-title h2{font-size:28px;}
+
+/* Grid */
+.grid{
+  display:grid;
+  gap:22px;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+
+/* Card */
+.card{
+  background:#fff;
+  padding:22px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+.card:hover{transform:translateY(-6px);}
+
+/* Skills */
+.skills span{
+  display:inline-block;
+  margin:6px;
+  padding:8px 14px;
+  background:#141e30;
+  color:#fff;
+  border-radius:20px;
+  font-size:14px;
+}
+
+/* Contact */
+.contact p{
+  margin-bottom:8px;
+}
+
+/* Footer */
+footer{
+  background:#141e30;
+  color:#fff;
+  text-align:center;
+  padding:18px;
+  font-size:14px;
+}
+
+/* Mobile */
+@media(max-width:600px){
+  header h1{font-size:26px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Rathisher V</h1>
+  <p>B.Tech Artificial Intelligence & Data Science</p>
+  <a href="#">Download Resume</a>
+</header>
+
+<!-- About -->
+<section>
+  <div class="section-title">
+    <h2>About Me</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <p>
+        I am a B.Tech Artificial Intelligence & Data Science student at
+        <b>Bannari Amman Institute of Technology</b>. My academic interests include
+        machine learning, data analysis, and software development. I am focused on
+        building a strong foundation in AI technologies and applying theoretical
+        knowledge to practical, real-world applications.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section>
+  <div class="section-title">
+    <h2>Education</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <p><b>B.Tech – Artificial Intelligence & Data Science</b></p>
+      <p>Bannari Amman Institute of Technology</p>
+      <p>2024 – 2028</p>
+    </div>
+    <div class="card">
+      <p><b>Higher Secondary Education (HSE)</b></p>
+      <p>SHRI VIDHYA MANDHIR</p>
+      <p>2022 – 2024</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section>
+  <div class="section-title">
+    <h2>Technical Skills</h2>
+  </div>
+  <div class="card skills">
+    <span>Python</span>
+    <span>Machine Learning</span>
+    <span>Artificial Intelligence</span>
+    <span>Data Analysis</span>
+    <span>HTML</span>
+    <span>CSS</span>
+  </div>
+</section>
+
+<!-- Projects -->
+<section>
+  <div class="section-title">
+    <h2>Projects</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>Student Performance Analysis</h3>
+      <p>Analyzed academic datasets using Python to identify trends and insights through data visualization.</p>
+    </div>
+    <div class="card">
+      <h3>Responsive Portfolio Website</h3>
+      <p>Designed and developed a responsive personal portfolio using HTML and CSS.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section>
+  <div class="section-title">
+    <h2>Contact</h2>
+  </div>
+  <div class="grid">
+    <div class="card contact">
+      <p><b>Phone:</b> 9876567894</p>
+      <p><b>Email:</b> rathish@gmail.com</p>
+      <p><b>Location:</b> Tamil Nadu, India</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Rathisher V | Portfolio
+</footer>
+
+</body>
+</html>
